@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "765964115916",
+    "project_id": "proxideals-7c103",
+    "storage_bucket": "proxideals-7c103.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:765964115916:android:2879057525e426b4750769",
+        "android_client_info": {
+          "package_name": "com.salmarg.frontend"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDU2vrbaDsGwMFGI18FmuD6oCaC_h5ul2Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
